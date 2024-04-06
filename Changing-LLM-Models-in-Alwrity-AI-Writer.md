@@ -10,7 +10,7 @@ Alwrity AI Writer provides users with the flexibility to switch between differen
 
 ### Google
 
-- **Google BERT**: Bidirectional Encoder Representations from Transformers (BERT) is a pre-trained LLM developed by Google, known for its effectiveness in natural language understanding tasks.
+- **Google Gemini Pro**: Bidirectional Encoder Representations from Transformers (BERT) is a pre-trained LLM developed by Google, known for its effectiveness in natural language understanding tasks.
 - **Google T5**: Text-To-Text Transfer Transformer (T5) is another powerful LLM from Google, capable of performing a wide range of text generation tasks.
 
 ### Minstral - WIP
