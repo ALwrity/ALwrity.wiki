@@ -1,4 +1,4 @@
-![](https://jmp.sh/eHM03ywc)
+![](https://github.com/AJaySi/AI-Blog-Writer/blob/main/workspace/audio_to_blog.gif)
 
 Alwrity, AI writer transcribes/translates audio files into unique blogs.
 One can provide the following inputs and convert them into blogs:
