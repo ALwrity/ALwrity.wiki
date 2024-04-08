@@ -1,1 +1,1 @@
-Welcome to the AI-Blog-Writer wiki!
+Welcome to Alwrity's wiki! The AI writer.
