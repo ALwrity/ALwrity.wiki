@@ -1,3 +1,4 @@
+> ![Check Latest AI SEO Tools Here](https://github.com/AJaySi/AI-Writer/issues?q=is%3Aissue+is%3Aopen+label%3A%22AI+SEO%22)
 ### Boost Your SEO Strategy with Alwrity's Advanced AI Tools
 
 A lot of On-page SEO tools are present for now. We are integrating APIs for Analytics which will better the content quality & hence SEO.
