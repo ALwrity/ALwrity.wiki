@@ -33,11 +33,11 @@ To clone the repository to your local machine, perform the following steps:
 2. **Navigate to the Desired Directory:** Use the `cd` command to move to the directory where you want to clone the repository. 
 
 3. **Clone the Repository:** Run the following command in PowerShell to clone the repository:
-`git clone https://github.com/AJaySi/AI-Blog-Writer.git`
+`git clone https://github.com/AJaySi/AI-Writer.git`
 This command will download all the files from the repository to your local machine.
 
 4. **Verify the Clone:** After the cloning process is complete, navigate into the newly created directory using: 
-`cd AI-Blog-Writer`
+`cd AI-Writer`
 
 ```
 ---
@@ -46,12 +46,12 @@ Once you've cloned the repository, you can proceed with the next steps for insta
 
 
 **Step 2**️⃣: Install required dependencies:
-- Open command prompt on your local machine: Press `Windows Key + R`, type `cmd`, then press Enter.
+- Open the command prompt on your local machine: Press `Windows Key + R`, type `cmd`, then press Enter.
 - Navigate to the folder from Step 1
-- Run: `python -m pip install -r requirements.txt`
+- Run: `pip install -r requirements.txt`
 
 **Step 3**️⃣: Run the script:
-- Execute: `python alwrity.py`
+- Execute: `streamlit run alwrity.py`
 
 **Step 4**️⃣: The tool will guide you through setting up your APIs.
 
