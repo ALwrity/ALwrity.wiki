@@ -1,4 +1,4 @@
-## Getting Started 🚀 🤞🤞🤞
+## Getting Started 🤞
 
 To start using this tool, simply follow one of the options below:
 ---
@@ -12,6 +12,24 @@ To start using this tool, simply follow one of the options below:
 
 - Type `python`. If Python is not installed, Windows will prompt you to 'Get Python'.
 - If Python is installed, you should see '>>>>>'.
+
+
+- Download Python 3.11 from the official Python website:
+-- Go to https://www.python.org/downloads/release/python-3116/
+-- Scroll down to the "Files" section
+
+- Download "Windows installer (64-bit)" for Windows 10
+-- Run the installer:
+-- Make sure to check "Add Python 3.11 to PATH" during installation
+-- Choose "Customize installation"
+-- In the optional features, make sure all options are selected
+-- In the advanced options, select "Install for all users" and "Add Python to environment variables"
+-- After installation, we'll need to:
+
+- Create a new virtual environment with Python 3.11
+-- Install the requirements in the new environment
+
+---
 
 **Installing Git on Windows:🛺**
 - Open PowerShell or Windows Terminal: Press `Windows Key + X`, then select "Windows Terminal".
