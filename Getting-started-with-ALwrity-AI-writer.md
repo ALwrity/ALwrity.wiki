@@ -3,6 +3,56 @@
 To start using this tool, simply follow one of the options below:
 ---
 
+## 🚦 Getting Started
+
+### Prerequisites
+
+#### Windows
+- Python 3.10+ (3.12 recommended)
+- Microsoft Visual C++ Build Tools 14.0 or greater
+  - Install with: `winget install Microsoft.VisualStudio.2022.BuildTools --silent --override "--wait --quiet --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"`
+- Rust Compiler
+  - Install with: `Invoke-WebRequest -Uri https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe -OutFile rustup-init.exe; ./rustup-init.exe -y`
+
+#### Linux
+- Python 3.10+ (3.12 recommended)
+- C/C++ compiler and development tools
+  - Install with: `sudo apt update && sudo apt install build-essential python3-dev`
+- Rust Compiler
+  - Install with: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y; source $HOME/.cargo/env`
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/AJaySi/AI-Writer.git
+   cd AI-Writer
+   ```
+
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Run the application:
+   ```bash
+   streamlit run alwrity.py
+   ```
+
+4. Visit the Alwrity UI in your browser at `http://localhost:8501`
+
+### Configuration
+
+Alwrity uses a configuration system that allows you to customize various aspects of the platform:
+
+1. **API Keys**: Add your API keys for various services (OpenAI, Google, etc.)
+2. **Language Settings**: Configure your preferred language and region
+3. **UI Preferences**: Customize the user interface
+4. **Storage Settings**: Configure where your content is stored
+
+Configuration can be done through the UI sidebar or by editing the configuration files directly.
+---
+
 ### Option 1: 𝗙𝗼𝗹𝗹𝗼𝘄 𝗺𝗲 Local Laptop Install 💻  (Recommended)
 
 **Step 0**️⃣: **Pre-requisites:** Git, Python3
