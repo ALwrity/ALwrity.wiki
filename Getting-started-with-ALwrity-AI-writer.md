@@ -25,6 +25,7 @@ To start using this tool, simply follow one of the options below:
    - Extract the ZIP file to your desired location (e.g., Desktop)
 
 2. Run the installer:
+   - Navigate to Getting Started Folder
    - Double-click `install.bat` in the extracted folder
    - If Windows asks for permission, click "Yes"
    - Follow the on-screen instructions
@@ -37,6 +38,8 @@ To start using this tool, simply follow one of the options below:
      cd path\to\ALwrity
      ```
    - Type `alwrity` and press Enter
+
+---
 
 ### Option 2: Manual Installation
 If the one-click installer doesn't work, follow these steps:
@@ -67,9 +70,53 @@ If the one-click installer doesn't work, follow these steps:
      alwrity
      ```
    - Press Enter
+---
 
 ### Troubleshooting Guide
+---
+## Prerequisites
 
+### Windows
+- Python 3.10+ (3.12 recommended)
+- Microsoft Visual C++ Build Tools 14.0 or greater
+  - Install with: `winget install Microsoft.VisualStudio.2022.BuildTools --silent --override "--wait --quiet --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"`
+- Rust Compiler
+  - Install with: `Invoke-WebRequest -Uri https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe -OutFile rustup-init.exe; ./rustup-init.exe -y`
+
+### Linux
+- Python 3.10+ (3.12 recommended)
+- C/C++ compiler and development tools
+  - Install with: `sudo apt update && sudo apt install build-essential python3-dev`
+- Rust Compiler
+  - Install with: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y; source $HOME/.cargo/env`
+
+>	```
+>	1). git clone https://github.com/AJaySi/AI-Writer.git
+>	2). pip install -r requirements.txt
+>	3). streamlit run alwrity.py
+>
+>	4). Visit Alwrity UI in a Browser & Start generation AI personalized content.
+>	```
+>
+>	### System Dependencies
+>	```
+>	You can run the install_dependencies.py script to check for system dependencies and assist with installation:
+>
+>	python install_dependencies.py
+>	```
+>	This script will help verify that all necessary system dependencies are installed and guide you through the installation process.
+>	### Updating to latest Code: (Existing users)
+>	```
+>	1). Git pull
+>	2). pip install -U -r requirements.txt
+>	3). streamlit run alwrity.py
+>	```
+>	</details>
+> </p>
+---
+Still stuck, [Open issue here](https://github.com/AJaySi/AI-Writer/issues) & Someone will bail you out.
+> ![Alwrity Documentation is here for more details](https://github.com/AJaySi/AI-Writer/wiki)
+---
 #### Common Issues and Solutions:
 
 1. "Python is not recognized"
